@@ -1,4 +1,4 @@
-# Fc_R-de_Squad_
+# Fc_R-de_Squad_website
 
 A documentary-style website about FCRideSquad's bicycle ride to Shirdi, Maharashtra.
 
